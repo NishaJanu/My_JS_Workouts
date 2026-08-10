@@ -1,0 +1,1 @@
+const emi =()=>principalAmount + (principalAmount*8/100);
