@@ -8,5 +8,9 @@ let arry = ["Apple","Orage","Grapes"]
 //  arry.pop()
 // let res = arry.slice(2,4)
 // arry.splice(4,0,"apple")
-let a = arry.join(" - ")
-console.log (a)
+// let a = arry.join(" - ")
+// console.log (a)
+
+
+let multi =(a)=> a*5
+console.log(multi(2))
